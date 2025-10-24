@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Table</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f7f9fc;
+      margin: 0;
+      padding: 40px;
+    }
+
+    .table-container {
+      width: 90%;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .table-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+      background-color: #f0f2f5;
+      border-bottom: 1px solid #ddd;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .table-header input {
+      padding: 8px 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      outline: none;
+    }
+
+    .table-header button {
+      background-color: #007bff;
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .table-header button:hover {
+      background-color: #005dc1;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      border-bottom: 1px solid #eee;
+    }
+
+    th {
+      background-color: #f9fafb;
+      color: #555;
+    }
+
+    td img {
+      width: 45px;
+      height: 45px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .action-btn {
+      display: flex;
+      gap: 8px;
+    }
+
+    .edit-btn, .delete-btn {
+      border: none;
+      padding: 6px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .edit-btn {
+      background-color: #00a6eb;
+      color: white;
+    }
+
+    .delete-btn {
+      background-color: #ff3b30;
+      color: white;
+    }
+
+    .edit-btn:hover {
+      background-color: #007bbd;
+    }
+
+    .delete-btn:hover {
+      background-color: #d72b1f;
+    }
+
+    tr:hover {
+      background-color: #f5f9ff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="table-container">
+    <div class="table-header">
+      <span>Product Details</span>
+      <div>
+        <input type="text" placeholder="Product">
+        <button>+ Add New</button>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>Product</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Owner</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><img src="https://i.imgur.com/N9K6V1D.png" alt="watch"></td>
+          <td>smart watch</td>
+          <td>test@gmail.com</td>
+          <td>apple</td>
+          <td>
+            <div class="action-btn">
+              <button class="edit-btn">✏</button>
+              <button class="delete-btn">🗑</button>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><img src="https://i.imgur.com/N9K6V1D.png" alt="watch"></td>
+          <td>smart watch</td>
+          <td>test@gmail.com</td>
+          <td>apple</td>
+          <td>
+            <div class="action-btn">
+              <button class="edit-btn">✏</button>
+              <button class="delete-btn">🗑</button>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><img src="https://i.imgur.com/N9K6V1D.png" alt="watch"></td>
+          <td>smart watch</td>
+          <td>test@gmail.com</td>
+          <td>apple</td>
+          <td>
+            <div class="action-btn">
+              <button class="edit-btn">✏</button>
+              <button class="delete-btn">🗑</button>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><img src="https://i.imgur.com/N9K6V1D.png" alt="watch"></td>
+          <td>smart watch</td>
+          <td>test@gmail.com</td>
+          <td>apple</td>
+          <td>
+            <div class="action-btn">
+              <button class="edit-btn">✏</button>
+              <button class="delete-btn">🗑</button>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td><img src="https://i.imgur.com/N9K6V1D.png" alt="watch"></td>
+          <td>smart watch</td>
+          <td>test@gmail.com</td>
+          <td>apple</td>
+          <td>
+            <div class="action-btn">
+              <button class="edit-btn">✏</button>
+              <button class="delete-btn">🗑</button>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>
